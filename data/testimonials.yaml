@@ -1,38 +1,37 @@
 testimonials:
   - avatar: /images/admin/avatar1.png
-    name: Hendra
+    name: Joko
     message: >-
       Saya membeli Bio Septictank dari septictank.bangunan.co dan hasilnya
-      sangat memuaskan. Instalasi cepat dan produk berkualitas tinggi.
+      sangat memuaskan. Instalasi profesional dan produk berkualitas tinggi.
     response: >-
       Terima kasih atas kepercayaan Anda! Kami senang dapat menyediakan Bio
-      Septictank berkualitas untuk proyek Anda.
+      Septictank terbaik untuk proyek Anda.
     rating: 4
   - avatar: /images/admin/avatar2.png
-    name: Lia
+    name: Wati
     message: >-
-      septictank.bangunan.co sangat membantu dalam mencari Bio Septictank yang
-      tepat untuk rumah saya. Produk yang saya beli luar biasa dan sesuai dengan
-      kebutuhan saya.
+      septictank.bangunan.co sangat membantu dalam menemukan Bio Septictank yang
+      tepat untuk proyek saya. Produk yang saya beli luar biasa dan sesuai
+      dengan kebutuhan saya.
     response: >-
       Terima kasih, atas kepercayaannya! Kami akan terus menyediakan produk
       terbaik untuk kebutuhan Anda.
     rating: 5
   - avatar: /images/admin/avatar3.png
-    name: Andi
+    name: Budi
     message: >-
-      Saya membeli Bio Septictank dari septictank.bangunan.co untuk proyek saya,
-      dan produk ini sangat berkualitas serta pengirimannya profesional.
+      Produk Bio Septictank dari septictank.bangunan.co luar biasa untuk proyek
+      renovasi saya. Proses pembelian mudah dan pengiriman tepat waktu.
     response: >-
-      Terima kasih! Kami berkomitmen untuk menyediakan Bio Septictank
-      berkualitas dengan layanan terbaik.
+      Senang mendengar Anda puas dengan produk kami. Terima kasih atas
+      kepercayaannya!
     rating: 4
   - avatar: /images/admin/avatar4.png
-    name: Joko
+    name: Budi
     message: >-
-      Bio Septictank dari septictank.bangunan.co benar-benar berkualitas dan
-      sesuai dengan kebutuhan proyek saya. Proses pembelian cepat dan layanan
-      mereka ramah.
+      Bio Septictank dari septictank.bangunan.co sangat baik dan sesuai dengan
+      kebutuhan proyek saya. Proses pembelian lancar dan layanan mereka ramah.
     response: >-
       Kami berkomitmen untuk menyediakan produk berkualitas tinggi, dan kami
       senang mendengar Anda puas.
@@ -40,17 +39,18 @@ testimonials:
   - avatar: /images/admin/avatar5.png
     name: Ratna
     message: >-
-      Produk Bio Septictank dari septictank.bangunan.co memuaskan dan layanan
-      mereka ramah.
+      Pelayanan septictank.bangunan.co sangat memuaskan. Produk Bio Septictank
+      yang saya beli memenuhi harapan dan sesuai dengan kebutuhan saya.
     response: >-
       Senang mendengar Anda puas dengan produk kami. Terima kasih atas
       kepercayaannya!
     rating: 4
   - avatar: /images/admin/avatar6.png
-    name: Dedi
+    name: Samsul
     message: >-
-      Bio Septictank dari septictank.bangunan.co sangat cocok dengan kebutuhan
-      proyek renovasi rumah saya. Proses pengiriman lancar dan produk
-      berkualitas tinggi.
-    response: Kami sangat menghargai ulasan Anda. Terima kasih atas kepercayaannya!
+      Saya membeli Bio Septictank dari septictank.bangunan.co, dan hasilnya
+      memuaskan. Pengirimannya cepat dan layanan mereka profesional.
+    response: >-
+      Terima kasih atas kepercayaannya. Kami sangat senang mendengar Anda puas
+      dengan Bio Septictank kami.
     rating: 5
